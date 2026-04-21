@@ -1,0 +1,6 @@
+@AcademicPulseAPI_HostAddress = http://localhost:5215
+
+GET {{AcademicPulseAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
